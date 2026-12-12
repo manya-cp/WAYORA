@@ -1,0 +1,6 @@
+{
+  "name": "WAYORA",
+  "description": "Every Journey, Better Together. Collaborative group itinerary canvas, real-time Trip War Room, group budget engine, contested-slot voting, and AI Travel Concierge.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
